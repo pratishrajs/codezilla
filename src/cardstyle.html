@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Card Style</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       background: radial-gradient(1200px 700px at 20% 10%, #f7faff 0%, #eef2ff 40%, #e9efff 60%, #e7ecff 100%) fixed;
+    }
+    .parent_wrapper
+    {
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Card Styling */
+    .card {
+      background: #fff;
+      width: 320px;
+      border-radius: 10px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h2 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .card-content p {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .card-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .card-button:hover {
+      background-color: #45a049;
+    }
+    .home-button {
+  background-color: #2196F3;
+  margin-left: 10px;
+}
+
+.home-button:hover {
+  background-color: #1976D2;
+}
+  </style>
+</head>
+
+<body>
+<div class="parent_wrapper">
+  <div class="card">
+    <img src="ASSETS/300x180.svg" alt="Card image">
+    <div class="card-content">
+      <h2>Card Title</h2>
+      <p>This is a short description about the content of the card. It's clean and responsive.</p>
+    </div>
+  </div>
+<a href="index.html" class="card-button home-button">Redirect to Home</a>
+</div>
+</body>
+
+</html>
