@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image and Link Page</title>
+
+    <style>
+        /* Background setup */
+        body {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Parent wrapper box */
+        .parent_wrapper {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            width: 420px;
+        }
+
+        /* Image styling */
+        .codezilla_img {
+            display: block;
+            width: 100%;
+            max-width: 250px;
+            margin: 0 auto 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .codezilla_img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Links styling */
+        a {
+            display: block;
+            font-size: 18px;
+            font-weight: 500;
+            color: #0d47a1;
+            text-decoration: none;
+            margin: 12px 0;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        a:hover {
+            color: #1976d2;
+            transform: translateY(-2px);
+        }
+
+        /* Redirect home link */
+        #redirect_home {
+            font-style: italic;
+            font-size: 17px;
+            color: #1565c0;
+            margin-top: 20px;
+            font-weight: 600;
+        }
+
+        #redirect_home:hover {
+            color: #0d47a1;
+            text-decoration: underline;
+        }
+
+        /* Responsive for smaller screens */
+        @media (max-width: 480px) {
+            .parent_wrapper {
+                width: 85%;
+                padding: 25px;
+            }
+
+            a {
+                font-size: 16px;
+            }
+
+            .codezilla_img {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent_wrapper">
+        <div>
+            <img class="codezilla_img" src="ASSETS/codezillaimage.jpg" alt="CodeZilla image">
+        </div>
+
+        <div>
+            <a href="https://codezilla.io">
+                Click here to open CodeZilla home page in the same tab
+            </a>
+            <a href="https://codezilla.io" target="_blank">
+                Click here to open CodeZilla home page in a new tab
+            </a>
+        </div>
+
+        <a href="index.html" id="redirect_home">
+            Redirect to Home
+        </a>
+    </div>
+</body>
+
+</html>

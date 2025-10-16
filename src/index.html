@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap" rel="stylesheet">
+    <title>codezilla project</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        /* ===== CSS Reset (minimal) ===== */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        }
+
+        /* ===== Page Background & Layout ===== */
+        body {
+            background: radial-gradient(1200px 700px at 20% 10%, #f7faff 0%, #eef2ff 40%, #e9efff 60%, #e7ecff 100%) fixed;
+            color: #111827;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        /* ===== Container Card ===== */
+        .wrap {
+            width: min(720px, 100%);
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 28px 28px 20px;
+            box-shadow:
+                0 10px 20px rgba(17, 24, 39, 0.08),
+                0 2px 6px rgba(17, 24, 39, 0.05);
+            border: 1px solid rgba(99, 102, 241, 0.15);
+            backdrop-filter: blur(2px);
+        }
+
+        /* ===== Heading Styles ===== */
+        h1,
+        h3,
+        h4,
+        h5 {
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(28px, 4.5vw, 40px);
+            letter-spacing: 0.5px;
+            background: linear-gradient(90deg, #1f2937, #111827);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+        }
+
+        h3,
+        h4 {
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 6px;
+        }
+
+        h5 {
+            margin-top: 18px;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            color: #4338ca;
+            text-transform: uppercase;
+        }
+
+        /* Subtle separators */
+        .meta {
+            display: grid;
+            gap: 6px;
+            padding-bottom: 14px;
+            border-bottom: 1px dashed rgba(99, 102, 241, 0.35);
+        }
+
+        /* ===== Links Section ===== */
+        .links {
+            display: grid;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        /* Make the inner link divs behave like cards */
+        .links>div {
+            background: #f8fafc;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease, background 160ms ease;
+        }
+
+        .links>div:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(17, 24, 39, 0.08);
+            border-color: #c7d2fe;
+            background: #f5f7ff;
+        }
+
+        /* Link-as-button styling */
+        a {
+            display: block;
+            padding: 14px 16px;
+            text-decoration: none;
+            color: #1f2937;
+            font-family: "BBH Sans Bogle", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+
+            letter-spacing: 0.2px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #a5b4fc;
+            outline-offset: 3px;
+            border-radius: 10px;
+        }
+
+        /* Small label style inside cards (optional icon style) */
+        .arrow {
+            float: right;
+            font-weight: 900;
+            color: #4f46e5;
+            transition: transform 160ms ease;
+        }
+
+        .links>div:hover .arrow {
+            transform: translateX(4px);
+        }
+
+        /* ===== Responsive tweaks ===== */
+        @media (min-width: 560px) {
+            .links {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="meta">
+            <h1>PRATISH RAJ S</h1>
+            <h3>RA2511042020046</h3>
+            <h4>B.TECH CSBS 1ST YEAR</h4>
+        </div>
+
+        <h5>project links</h5>
+
+        <div class="links">
+            <div>
+                <a href="signupform.html">
+                    sign up form <span class="arrow">→</span>
+                </a>
+            </div>
+            <div>
+                <a href="cardstyle.html">
+                    style card <span class="arrow">→</span>
+                </a>
+            </div>
+            <div>
+                <a href="imageandlinkpage.html">
+                    image and link page <span class="arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
